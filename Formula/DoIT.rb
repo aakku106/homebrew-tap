@@ -5,20 +5,20 @@
 class Doit < Formula
   desc "A sleek CLI Task manager tool built with Go & WASM SQLite3."
   homepage "https://adarashagaihre.com.np"
-  version "0.0.1-alpha.1-GoRealeaserFix"
+  version "0.0.2-alpha.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aakku106/DoIT/releases/download/v0.0.1-alpha.1-GoRealeaserFix/doit_Darwin_amd64.tar.gz"
-      sha256 "33a5f7df112973d96be8d9559ec8d1b4587ce546996e37e78625688469a148ea"
+      url "https://github.com/aakku106/DoIT/releases/download/v0.0.2-alpha.0/doit_Darwin_amd64.tar.gz"
+      sha256 "68b071ca6dddcce656fee18a3d3b7637ee10b5e338b5c67945a85be8e3ca633e"
 
       define_method(:install) do
         bin.install "doit"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aakku106/DoIT/releases/download/v0.0.1-alpha.1-GoRealeaserFix/doit_Darwin_arm64.tar.gz"
-      sha256 "4ee7c655698454999257db25d8e348058c43b70ee745a3fc02e1a6bb60537aa0"
+      url "https://github.com/aakku106/DoIT/releases/download/v0.0.2-alpha.0/doit_Darwin_arm64.tar.gz"
+      sha256 "6793d34e2178ce644c4a55c39c0486de3f320471f277a023b052ea8f283d3c92"
 
       define_method(:install) do
         bin.install "doit"
@@ -28,22 +28,22 @@ class Doit < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aakku106/DoIT/releases/download/v0.0.1-alpha.1-GoRealeaserFix/doit_Linux_amd64.tar.gz"
-      sha256 "92e90c448a295a5078e742b74ee4d57105978837084ea41fbbb5736779d2bf93"
+      url "https://github.com/aakku106/DoIT/releases/download/v0.0.2-alpha.0/doit_Linux_amd64.tar.gz"
+      sha256 "8cc173b640f7d8e4e77b578460fe0c7ad71658eb480f267a9669d2f7eafb016d"
       define_method(:install) do
         bin.install "doit"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/aakku106/DoIT/releases/download/v0.0.1-alpha.1-GoRealeaserFix/doit_Linux_arm.tar.gz"
-      sha256 "61021fffc3e0dccbfcf81a2c239e9e57dfc46fe1acbaa335c4a6e7f6170c6086"
+      url "https://github.com/aakku106/DoIT/releases/download/v0.0.2-alpha.0/doit_Linux_arm.tar.gz"
+      sha256 "e1e8826594d2cf55ce87587a591dc0e6d4e289e5ce179f3e8a7fcfb5aaa844e5"
       define_method(:install) do
         bin.install "doit"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aakku106/DoIT/releases/download/v0.0.1-alpha.1-GoRealeaserFix/doit_Linux_arm64.tar.gz"
-      sha256 "55a12bd309809a3296adfa088efa4075a7c6218fc17ab414e8cbea82a96c7b1d"
+      url "https://github.com/aakku106/DoIT/releases/download/v0.0.2-alpha.0/doit_Linux_arm64.tar.gz"
+      sha256 "f3e43563cddca90387e0975fd14849e3c1d8edaa230464a1d602e1f1c169edce"
       define_method(:install) do
         bin.install "doit"
       end
